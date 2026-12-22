@@ -1,0 +1,8 @@
+fiscal_year,cfo_cr,cfi_cr,cff_cr,net_change_cr,source_report,notes
+FY2020,263.23,29.64,-195.15,97.72,Annual Report FY2020-21 (prior-year column),
+FY2021,229.53,-3.95,-226.68,-1.11,Annual Report FY2020-21,Restated in FY2021-22 report to CFO 222.12 and CFI 1.20
+FY2022,277.66,-85.37,-327.13,-134.84,Annual Report FY2021-22,
+FY2023,2610.52,-215.36,,,Annual Report FY2023-24 (prior-year column),Financing and net change not cleanly extracted from the PDF; verify manually
+FY2024,370.19,-71.94,-1010.62,-712.38,Annual Report FY2023-24,
+FY2025,372.90,-10.96,-379.57,-17.63,Annual Report FY2024-25,
+FY2026,-262.22,412.72,-68.65,81.86,Annual Report FY2025-26,
